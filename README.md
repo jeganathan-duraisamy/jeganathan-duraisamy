@@ -1,8 +1,6 @@
-# Hi, I'm Jeganathan Duraisamy 👋
+# Hi, I'm Jeganathan Duraisamy 
 
 **Data Analyst / Data Scientist** - MSc Data Science (University of Surrey) · Microsoft **PL-300** In-progress
-
-![Microsoft PL-300](https://img.shields.io/badge/Microsoft_Certified-PL--300_Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 I turn messy, real-world data into decisions - exploratory analysis, machine-learning models, and clear reporting that stakeholders can act on.
 
