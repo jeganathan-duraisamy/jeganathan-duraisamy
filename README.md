@@ -65,6 +65,7 @@ I turn messy, real-world data into decisions - exploratory analysis, machine-lea
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [🎬 Movie Recommender - Echo Chamber](https://github.com/jeganathan-duraisamy/movie-recommender-echo-chamber) | Hybrid recommender that breaks the filter bubble. Content-Based → Collaborative → SVD, evaluated on diversity, novelty & relevance trade-offs. MovieLens 25M | Python, Scikit-learn, Pandas, NumPy |
+| [📉 UK Inflation Prediction](https://github.com/jeganathan-duraisamy/IMPACT-OF-ENERGY-PRICE-IN-THE-INFLATION-OF-THE-UNITED-KINGDOM-) | Predicting UK inflation from energy prices. Multiple Linear Regression → Stepwise → ARIMA forecast. R² 0.87, forecast to mid-2023. 10yrs weekly data | R, forecast, ggplot2, corrplot |
 | [🔍 Fraud Risk Detection](https://github.com/jeganathan-duraisamy/fraud-risk-detection) | Fraud classification on 6.3M+ transactions. PR-AUC: 0.999. Leakage-controlled and explainable | Python, Scikit-learn, Random Forest |
 | [🧠 NLP NER Classification](https://github.com/jeganathan-duraisamy/nlp-ner-classification) | NER & POS tagging - model comparison of SVM vs RNN and TF-IDF vs Count Vectorization, with error analysis | TensorFlow, Python, Flask |
 | [💧 ML Air & Water Quality](https://github.com/jeganathan-duraisamy/ml-air-water-quality) | Benchmarking CatBoost, KNN, MIL, MLP & Q-Learning on environmental datasets. Q-Learning: 100% accuracy | Scikit-learn, Keras, Python |
